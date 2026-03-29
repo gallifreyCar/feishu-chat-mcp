@@ -1,0 +1,25 @@
+# 排除敏感配置文件
+.feishu-chat/
+*.json
+!scripts/feishu_config_template.json
+
+# 排除其他敏感文件
+.env
+*.secret
+*_secret*
+*_key*
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
